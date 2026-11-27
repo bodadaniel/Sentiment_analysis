@@ -4,7 +4,7 @@
 
 Binary sentiment classification (positive / negative) of Amazon product reviews from the automotive segment, comparing LSTM models with pre-trained word embeddings against a fine-tuned BERT model.
 
-This repository accompanies my thesis at **Eötvös Loránd University (ELTE AI)**, MSc in Mathematics, Data Analytics and Machine Learning (2022).
+This repository accompanies my thesis, completed as part of the Postgraduate Specialization Programme in Data Analytics and Machine Learning at Eötvös Loránd University (ELTE AI), in 2022.
 
 ## Overview
 
