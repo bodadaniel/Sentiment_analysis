@@ -1,9 +1,5 @@
 # NLP Thesis ELTE AI
 
-## Title
-
-NLP: Sentiment analysis on product reviews at Amazon
-
 # Sentiment Analysis on Amazon Automotive Product Reviews
 
 Binary sentiment classification (positive / negative) of Amazon product reviews from the automotive segment, comparing LSTM models with pre-trained word embeddings against a fine-tuned BERT model.
